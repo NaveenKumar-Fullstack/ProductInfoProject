@@ -6,7 +6,7 @@ public class Product {
 
         name="Laptop";
         price=999.9;
-        quantity=10;
+        quantity=12;
 
         System.out.println("name: "+name+"price: "+price+"quantity: "+quantity);
     }
